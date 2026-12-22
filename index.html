@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gillespie Family Pool Service | Bradenton & Lakewood Ranch, FL</title>
+<meta name="description" content="Family-owned pool maintenance, chemical diagnostics, and equipment repair serving Bradenton, Lakewood Ranch, and greater Manatee & Sarasota County, Florida.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#0f172a',
+          pool: '#0284c7',
+          water: '#0ea5e9',
+        },
+        fontFamily: {
+          display: ['"Fraunces"', 'ui-serif', 'Georgia', 'serif'],
+          body: ['"Inter"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        },
+      },
+    },
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', ui-sans-serif, system-ui, sans-serif; }
+  .font-display { font-family: 'Fraunces', ui-serif, Georgia, serif; }
+  .ripple-bg {
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(14,165,233,0.10) 0%, transparent 40%),
+      radial-gradient(circle at 85% 0%, rgba(2,132,199,0.12) 0%, transparent 45%);
+  }
+  .water-line {
+    background: linear-gradient(90deg, transparent, #0ea5e9, transparent);
+  }
+  ::selection { background: #0ea5e9; color: #ffffff; }
+  .grain {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+  }
+
+  @keyframes skimmer-bob {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-10px) rotate(2deg); }
+  }
+  @keyframes skimmer-net-wave {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-18deg); }
+    50% { transform: rotate(14deg); }
+    75% { transform: rotate(-10deg); }
+  }
+  @keyframes skimmer-drip {
+    0% { transform: translateY(0); opacity: 0.7; }
+    100% { transform: translateY(14px); opacity: 0; }
+  }
+  @keyframes skimmer-blink {
+    0%, 92%, 100% { transform: scaleY(1); }
+    95% { transform: scaleY(0.1); }
+  }
+  #pool-skimmer-mascot {
+    left: 0;
+    top: 0;
+    width: 80px;
+    height: 112px;
+    transition: left 2.6s cubic-bezier(0.65,0,0.35,1), top 2.6s cubic-bezier(0.65,0,0.35,1);
+    will-change: left, top;
+  }
+  #pool-skimmer-mascot .skimmer-flip {
+    transition: transform 400ms ease;
+  }
+  #pool-skimmer-mascot.facing-left .skimmer-flip {
+    transform: scaleX(-1);
+  }
+  #pool-skimmer-mascot .skimmer-float {
+    animation: skimmer-bob 4.5s ease-in-out infinite;
+    transform-origin: 50% 85%;
+  }
+  #pool-skimmer-mascot .skimmer-hoop {
+    transform-origin: 50% 100%;
+  }
+  #pool-skimmer-mascot.is-waving .skimmer-hoop {
+    animation: skimmer-net-wave 650ms ease-in-out infinite;
+  }
+  #pool-skimmer-mascot .skimmer-eyes {
+    animation: skimmer-blink 5.5s ease-in-out infinite;
+    transform-origin: 50% 50%;
+  }
+  #pool-skimmer-mascot .drip {
+    animation: skimmer-drip 2.2s ease-in infinite;
+  }
+  #pool-skimmer-mascot .drip:nth-child(2) { animation-delay: 0.7s; }
+  #pool-skimmer-mascot .drip:nth-child(3) { animation-delay: 1.4s; }
+  #pool-skimmer-mascot .skimmer-bubble {
+    transition: opacity 200ms ease;
+  }
+</style>
+</head>
+<body class="bg-slate-50 text-ink antialiased">
+
+<a href="#quote" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-water focus:text-white focus:px-4 focus:py-2 focus:rounded-md">Skip to contact form</a>
+
+<header class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-ink/70 border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex items-center justify-between h-20">
+      <a href="#top" class="flex items-center gap-3 group">
+        <span class="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-water to-pool shadow-lg shadow-sky-900/40">
+          <svg class="h-5 w-5 text-white" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 16c1.5 1.4 3 1.4 4.5 0s3-1.4 4.5 0 3 1.4 4.5 0 3-1.4 4.5 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M3 20c1.5 1.4 3 1.4 4.5 0s3-1.4 4.5 0 3 1.4 4.5 0 3-1.4 4.5 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+            <path d="M12 3v9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M8.5 6.5 12 3l3.5 3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="flex flex-col leading-none">
+          <span class="font-display text-white text-lg tracking-tight font-semibold">Gillespie</span>
+          <span class="text-[10px] tracking-[0.2em] text-sky-300/80 font-medium">FAMILY POOL SERVICE</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-9 text-sm font-medium text-slate-300">
+        <a href="#services" class="hover:text-white transition-colors duration-200">Services</a>
+        <a href="#pricing" class="hover:text-white transition-colors duration-200">Pricing</a>
+        <a href="#quote" class="hover:text-white transition-colors duration-200">Get a Quote</a>
+        <span class="h-4 w-px bg-white/15"></span>
+        <span class="text-slate-400">Bradenton &amp; Lakewood Ranch</span>
+      </nav>
+
+      <a href="tel:19415551772" class="inline-flex items-center gap-2 rounded-full bg-water hover:bg-sky-400 text-ink font-semibold text-sm px-5 py-2.5 shadow-lg shadow-sky-900/30 transition-colors duration-200">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.9 21 3 13.1 3 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" fill="currentColor"/>
+        </svg>
+        (941) 555-1772
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="relative overflow-hidden bg-ink ripple-bg grain pt-40 pb-28 lg:pt-52 lg:pb-36">
+    <div class="pointer-events-none absolute -top-24 -right-24 h-[28rem] w-[28rem] rounded-full bg-pool/20 blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 left-0 h-72 w-72 rounded-full bg-water/10 blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-16 items-end">
+      <div class="lg:col-span-8">
+        <p class="text-sky-300/90 text-sm font-semibold tracking-wide mb-6">Serving Manatee &amp; Sarasota County since 1998</p>
+        <h1 class="font-display text-white text-5xl sm:text-6xl lg:text-7xl leading-[1.05] tracking-tight">
+          Crystal Clear Water.<br>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-water to-sky-200">Family-Owned Care.</span>
+        </h1>
+        <p class="mt-8 text-lg text-slate-300 max-w-xl leading-relaxed">
+          Three generations of Gillespies have kept backyards in Bradenton, Lakewood Ranch, Palmetto, and University Park swim-ready — rain, shine, or hurricane season. No call centers, no rotating technicians. Just the same trusted face at your gate every week.
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-4">
+          <a href="tel:19415551772" class="inline-flex items-center justify-center gap-2 rounded-lg bg-water hover:bg-sky-400 text-ink font-semibold px-7 py-4 text-base shadow-xl shadow-sky-950/50 transition-colors duration-200">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.9 21 3 13.1 3 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" fill="currentColor"/>
+            </svg>
+            Call (941) 555-1772
+          </a>
+          <a href="#quote" class="inline-flex items-center justify-center gap-2 rounded-lg border border-white/20 hover:border-water/60 hover:bg-white/5 text-white font-semibold px-7 py-4 text-base transition-colors duration-200">
+            Get a Free Water Test
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4">
+        <div class="rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-sm p-7">
+          <div class="flex items-center gap-1 text-water">
+            <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 14.9 4.4 18l1.4-6.2L1 7.5l6.4-.6L10 1z"/></svg>
+            <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 14.9 4.4 18l1.4-6.2L1 7.5l6.4-.6L10 1z"/></svg>
+            <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 14.9 4.4 18l1.4-6.2L1 7.5l6.4-.6L10 1z"/></svg>
+            <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 14.9 4.4 18l1.4-6.2L1 7.5l6.4-.6L10 1z"/></svg>
+            <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L10 14.9 4.4 18l1.4-6.2L1 7.5l6.4-.6L10 1z"/></svg>
+          </div>
+          <p class="mt-4 text-slate-200 text-base leading-relaxed font-display italic">
+            "Same technician for six years straight. Our water hasn't turned green once — even through three tropical storms."
+          </p>
+          <p class="mt-4 text-sm text-slate-400">— Marcus R., Lakewood Ranch homeowner</p>
+          <div class="mt-6 pt-6 border-t border-white/10 grid grid-cols-3 gap-4 text-center">
+            <div>
+              <p class="text-white font-display text-2xl">26+</p>
+              <p class="text-[11px] text-slate-400 uppercase tracking-wide mt-1">Years local</p>
+            </div>
+            <div>
+              <p class="text-white font-display text-2xl">640</p>
+              <p class="text-[11px] text-slate-400 uppercase tracking-wide mt-1">Pools serviced</p>
+            </div>
+            <div>
+              <p class="text-white font-display text-2xl">1</p>
+              <p class="text-[11px] text-slate-400 uppercase tracking-wide mt-1">Family running it</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="bg-slate-50 py-24 lg:py-32">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="max-w-2xl mb-14">
+        <p class="text-pool text-sm font-semibold tracking-wide mb-3">What we do</p>
+        <h2 class="font-display text-4xl sm:text-5xl text-ink tracking-tight leading-tight">
+          Care built around your pool's actual condition, not a generic checklist
+        </h2>
+        <p class="mt-5 text-slate-600 text-lg leading-relaxed">
+          Every visit is logged, every chemical reading recorded, and every repair explained in plain language before we touch a single valve.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6">
+
+        <div class="lg:col-span-2 group rounded-2xl bg-white border border-slate-200 p-8 sm:p-10 hover:-translate-y-1 hover:shadow-2xl transition duration-300 flex flex-col">
+          <div class="flex items-start justify-between gap-6">
+            <div>
+              <span class="inline-flex items-center rounded-full bg-sky-50 text-pool text-xs font-semibold px-3 py-1 mb-4">Most requested</span>
+              <h3 class="font-display text-2xl text-ink">Weekly Full-Service Protocol</h3>
+              <p class="mt-2 text-slate-600 max-w-md">The complete hands-off experience — we arrive, we handle everything, you swim.</p>
+            </div>
+            <span class="hidden sm:flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-pool to-water text-white">
+              <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 4h16v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4z" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M4 9h16" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M8 4V2M16 4V2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </div>
+
+          <ul class="mt-8 grid sm:grid-cols-2 gap-x-8 gap-y-4">
+            <li class="flex items-start gap-3">
+              <svg class="h-5 w-5 text-pool shrink-0 mt-0.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              <span class="text-slate-700">Net surface debris, skim tile line and steps</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="h-5 w-5 text-pool shrink-0 mt-0.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              <span class="text-slate-700">Brush walls, floor, and behind steps weekly</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="h-5 w-5 text-pool shrink-0 mt-0.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              <span class="text-slate-700">Empty skimmer &amp; pump baskets</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="h-5 w-5 text-pool shrink-0 mt-0.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              <span class="text-slate-700">Test &amp; balance chlorine, pH, alkalinity, stabilizer</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="h-5 w-5 text-pool shrink-0 mt-0.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              <span class="text-slate-700">Inspect &amp; backwash filter as needed</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="h-5 w-5 text-pool shrink-0 mt-0.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              <span class="text-slate-700">Check pump, timer &amp; equipment pad</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="h-5 w-5 text-pool shrink-0 mt-0.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              <span class="text-slate-700">Vacuum as needed for storm debris</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="h-5 w-5 text-pool shrink-0 mt-0.5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              <span class="text-slate-700">Digital visit log texted to you same day</span>
+            </li>
+          </ul>
+
+          <div class="mt-auto pt-8">
+            <a href="#quote" class="inline-flex items-center gap-2 text-pool font-semibold hover:text-sky-700 transition-colors duration-200">
+              Request this service
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-6">
+          <div class="group rounded-2xl bg-white border border-slate-200 p-7 hover:-translate-y-1 hover:shadow-2xl transition duration-300">
+            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-50 text-pool">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 3v4M15 3v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <rect x="5" y="7" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M9 13h6M9 17h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <h3 class="mt-5 font-display text-xl text-ink">Chemical Diagnostics</h3>
+            <p class="mt-2 text-slate-600 text-sm leading-relaxed">
+              Lab-grade digital testing for chlorine, pH, alkalinity, calcium hardness, phosphates, and stabilizer — with a written treatment plan, not guesswork.
+            </p>
+            <a href="#quote" class="mt-4 inline-flex items-center gap-1.5 text-sm text-pool font-semibold hover:text-sky-700 transition-colors duration-200">
+              Learn more
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="group rounded-2xl bg-white border border-slate-200 p-7 hover:-translate-y-1 hover:shadow-2xl transition duration-300">
+            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-50 text-pool">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10.3 4.3a2 2 0 013.4 0l.4.7a2 2 0 001.7 1l.8-.1a2 2 0 012.1 2.1l-.1.8a2 2 0 001 1.7l.7.4a2 2 0 010 3.4l-.7.4a2 2 0 00-1 1.7l.1.8a2 2 0 01-2.1 2.1l-.8-.1a2 2 0 00-1.7 1l-.4.7a2 2 0 01-3.4 0l-.4-.7a2 2 0 00-1.7-1l-.8.1a2 2 0 01-2.1-2.1l.1-.8a2 2 0 00-1-1.7l-.7-.4a2 2 0 010-3.4l.7-.4a2 2 0 001-1.7l-.1-.8a2 2 0 012.1-2.1l.8.1a2 2 0 001.7-1l.4-.7z" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </span>
+            <h3 class="mt-5 font-display text-xl text-ink">Equipment &amp; Pump Repair Tuning</h3>
+            <p class="mt-2 text-slate-600 text-sm leading-relaxed">
+              Pump rebuilds, salt-cell replacement, heater diagnostics, and variable-speed tuning that cuts energy costs without cutting corners.
+            </p>
+            <a href="#quote" class="mt-4 inline-flex items-center gap-1.5 text-sm text-pool font-semibold hover:text-sky-700 transition-colors duration-200">
+              Learn more
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="bg-white py-24 lg:py-32 border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="max-w-2xl mb-14">
+        <p class="text-pool text-sm font-semibold tracking-wide mb-3">Membership plans</p>
+        <h2 class="font-display text-4xl sm:text-5xl text-ink tracking-tight leading-tight">
+          Straightforward pricing, zero surprise invoices
+        </h2>
+        <p class="mt-5 text-slate-600 text-lg leading-relaxed">
+          Residential pools up to 20,000 gallons in Bradenton and Lakewood Ranch. Larger pools, spas, and screened enclosures quoted after a free site visit.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-6 items-stretch">
+
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-8 flex flex-col hover:-translate-y-1 hover:shadow-xl transition duration-300">
+          <h3 class="font-display text-xl text-ink">Chemical Only</h3>
+          <p class="mt-1 text-sm text-slate-500">For pools you clean yourself</p>
+          <div class="mt-6 flex items-baseline gap-1">
+            <span class="font-display text-4xl text-ink">$125</span>
+            <span class="text-slate-500 text-sm">/ month</span>
+          </div>
+          <p class="mt-1 text-xs text-slate-400">Weekly visits, billed monthly</p>
+
+          <ul class="mt-7 space-y-3.5 text-sm flex-1">
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="h-5 w-5 text-pool shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Full chemical testing &amp; balancing
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="h-5 w-5 text-pool shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Chlorine, pH &amp; alkalinity dosing
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="h-5 w-5 text-pool shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Digital visit log &amp; text confirmation
+            </li>
+            <li class="flex items-start gap-3 text-slate-400">
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6.7 5.3a1 1 0 00-1.4 1.4L10.6 12l-5.3 5.3a1 1 0 101.4 1.4L12 13.4l5.3 5.3a1 1 0 001.4-1.4L13.4 12l5.3-5.3a1 1 0 00-1.4-1.4L12 10.6 6.7 5.3z" clip-rule="evenodd"/></svg>
+              Netting &amp; brushing
+            </li>
+            <li class="flex items-start gap-3 text-slate-400">
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6.7 5.3a1 1 0 00-1.4 1.4L10.6 12l-5.3 5.3a1 1 0 101.4 1.4L12 13.4l5.3 5.3a1 1 0 001.4-1.4L13.4 12l5.3-5.3a1 1 0 00-1.4-1.4L12 10.6 6.7 5.3z" clip-rule="evenodd"/></svg>
+              Equipment inspection
+            </li>
+          </ul>
+
+          <a href="#quote" class="mt-8 inline-flex items-center justify-center rounded-lg border border-slate-300 hover:border-pool hover:text-pool text-ink font-semibold px-6 py-3 text-sm transition-colors duration-200">
+            Start Chemical Only
+          </a>
+        </div>
+
+        <div class="relative rounded-2xl border-2 border-pool bg-ink p-8 flex flex-col shadow-2xl shadow-sky-950/30 hover:-translate-y-1 transition duration-300 lg:-my-4 lg:py-12">
+          <span class="absolute -top-3.5 left-8 rounded-full bg-water text-ink text-xs font-bold px-3 py-1 tracking-wide">Most popular</span>
+          <h3 class="font-display text-xl text-white">Weekly Maintenance</h3>
+          <p class="mt-1 text-sm text-slate-400">Complete hands-off care</p>
+          <div class="mt-6 flex items-baseline gap-1">
+            <span class="font-display text-4xl text-white">$175</span>
+            <span class="text-slate-400 text-sm">/ month</span>
+          </div>
+          <p class="mt-1 text-xs text-slate-500">Weekly visits, billed monthly</p>
+
+          <ul class="mt-7 space-y-3.5 text-sm flex-1">
+            <li class="flex items-start gap-3 text-slate-200">
+              <svg class="h-5 w-5 text-water shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Everything in Chemical Only
+            </li>
+            <li class="flex items-start gap-3 text-slate-200">
+              <svg class="h-5 w-5 text-water shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Net, skim &amp; brush every visit
+            </li>
+            <li class="flex items-start gap-3 text-slate-200">
+              <svg class="h-5 w-5 text-water shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Basket &amp; filter maintenance
+            </li>
+            <li class="flex items-start gap-3 text-slate-200">
+              <svg class="h-5 w-5 text-water shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Routine equipment inspection
+            </li>
+            <li class="flex items-start gap-3 text-slate-200">
+              <svg class="h-5 w-5 text-water shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Storm-debris cleanup included
+            </li>
+          </ul>
+
+          <a href="#quote" class="mt-8 inline-flex items-center justify-center rounded-lg bg-water hover:bg-sky-400 text-ink font-semibold px-6 py-3 text-sm shadow-lg shadow-sky-950/40 transition-colors duration-200">
+            Start Weekly Maintenance
+          </a>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-8 flex flex-col hover:-translate-y-1 hover:shadow-xl transition duration-300">
+          <h3 class="font-display text-xl text-ink">Elite Pool Care</h3>
+          <p class="mt-1 text-sm text-slate-500">For discerning owners &amp; large pools</p>
+          <div class="mt-6 flex items-baseline gap-1">
+            <span class="font-display text-4xl text-ink">$245</span>
+            <span class="text-slate-500 text-sm">/ month</span>
+          </div>
+          <p class="mt-1 text-xs text-slate-400">Weekly visits, billed monthly</p>
+
+          <ul class="mt-7 space-y-3.5 text-sm flex-1">
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="h-5 w-5 text-pool shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Everything in Weekly Maintenance
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="h-5 w-5 text-pool shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Quarterly filter deep-clean
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="h-5 w-5 text-pool shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Salt cell &amp; equipment tuning
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="h-5 w-5 text-pool shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Priority same-day repair calls
+            </li>
+            <li class="flex items-start gap-3 text-slate-700">
+              <svg class="h-5 w-5 text-pool shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7.5 7.5a1 1 0 01-1.4 0l-3.5-3.5a1 1 0 111.4-1.4l2.8 2.8 6.8-6.8a1 1 0 011.4 0z" clip-rule="evenodd"/></svg>
+              Direct cell phone to your technician
+            </li>
+          </ul>
+
+          <a href="#quote" class="mt-8 inline-flex items-center justify-center rounded-lg border border-slate-300 hover:border-pool hover:text-pool text-ink font-semibold px-6 py-3 text-sm transition-colors duration-200">
+            Start Elite Pool Care
+          </a>
+        </div>
+
+      </div>
+
+      <p class="mt-8 text-sm text-slate-500 max-w-2xl">
+        All plans include a free initial water test and equipment walkthrough. Salt, chlorine tablets, and major parts billed at cost with no markup games. Cancel or pause anytime — we ask for two weeks' notice.
+      </p>
+    </div>
+  </section>
+
+  <section id="quote" class="relative bg-ink grain py-24 lg:py-32 overflow-hidden">
+    <div class="pointer-events-none absolute top-0 inset-x-0 h-px water-line"></div>
+    <div class="pointer-events-none absolute -bottom-32 -left-32 h-96 w-96 rounded-full bg-pool/10 blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-16">
+      <div class="lg:col-span-5">
+        <p class="text-sky-300/90 text-sm font-semibold tracking-wide mb-4">Get started</p>
+        <h2 class="font-display text-4xl sm:text-5xl text-white tracking-tight leading-tight">
+          Tell us about your pool
+        </h2>
+        <p class="mt-5 text-slate-400 text-lg leading-relaxed max-w-md">
+          A Gillespie family member will personally call you within one business day with a firm quote — no automated dispatch, no sales script.
+        </p>
+
+        <div class="mt-10 space-y-5">
+          <div class="flex items-start gap-4">
+            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/5 border border-white/10 text-water">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 21s-7-6.3-7-11a7 7 0 1114 0c0 4.7-7 11-7 11z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <div>
+              <p class="text-white font-medium">Service area</p>
+              <p class="text-slate-400 text-sm mt-0.5">Bradenton, Lakewood Ranch, Palmetto, University Park &amp; greater Manatee/Sarasota County</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/5 border border-white/10 text-water">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.9 21 3 13.1 3 3c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" fill="currentColor"/></svg>
+            </span>
+            <div>
+              <p class="text-white font-medium">Prefer to talk now?</p>
+              <a href="tel:19415551772" class="text-slate-400 text-sm mt-0.5 hover:text-water transition-colors duration-200">(941) 555-1772</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <form class="rounded-2xl bg-white/[0.04] border border-white/10 p-7 sm:p-10 backdrop-blur-sm">
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label for="name" class="block text-sm font-medium text-slate-300 mb-2">Full name</label>
+              <input type="text" id="name" name="name" required placeholder="Jane Alvarez"
+                class="w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-water focus:border-water transition-colors duration-200">
+            </div>
+            <div>
+              <label for="phone" class="block text-sm font-medium text-slate-300 mb-2">Phone number</label>
+              <input type="tel" id="phone" name="phone" required placeholder="(941) 000-0000"
+                class="w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-water focus:border-water transition-colors duration-200">
+            </div>
+          </div>
+
+          <div class="mt-6">
+            <label for="email" class="block text-sm font-medium text-slate-300 mb-2">Email address</label>
+            <input type="email" id="email" name="email" required placeholder="jane@email.com"
+              class="w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-water focus:border-water transition-colors duration-200">
+          </div>
+
+          <div class="mt-6">
+            <label for="neighborhood" class="block text-sm font-medium text-slate-300 mb-2">Neighborhood or subdivision</label>
+            <input type="text" id="neighborhood" name="neighborhood" placeholder="e.g. Country Club East, Lakewood Ranch"
+              class="w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-water focus:border-water transition-colors duration-200">
+          </div>
+
+          <div class="mt-6">
+            <label for="notes" class="block text-sm font-medium text-slate-300 mb-2">Pool size &amp; notes</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Approximate gallons, screen enclosure, salt vs. chlorine, current issues..."
+              class="w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-water focus:border-water transition-colors duration-200 resize-none"></textarea>
+          </div>
+
+          <div class="mt-6">
+            <label for="plan" class="block text-sm font-medium text-slate-300 mb-2">Interested in</label>
+            <select id="plan" name="plan"
+              class="w-full rounded-lg bg-white/5 border border-white/15 px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-water focus:border-water transition-colors duration-200">
+              <option class="bg-ink" value="chemical-only">Chemical Only — $125/mo</option>
+              <option class="bg-ink" value="weekly-maintenance" selected>Weekly Maintenance — $175/mo</option>
+              <option class="bg-ink" value="elite">Elite Pool Care — $245/mo</option>
+              <option class="bg-ink" value="repair">One-time repair / equipment tuning</option>
+              <option class="bg-ink" value="unsure">Not sure yet</option>
+            </select>
+          </div>
+
+          <button type="submit"
+            class="mt-8 w-full inline-flex items-center justify-center gap-2 rounded-lg bg-water hover:bg-sky-400 text-ink font-semibold px-6 py-4 text-base shadow-lg shadow-sky-950/40 transition-colors duration-200">
+            Request My Free Quote
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="mt-4 text-xs text-slate-500 text-center">We respond within one business day. No spam, no shared lists — ever.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bg-ink border-t border-white/10 py-12">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+    <div class="flex items-center gap-3">
+      <span class="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-water to-pool">
+        <svg class="h-4 w-4 text-white" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 16c1.5 1.4 3 1.4 4.5 0s3-1.4 4.5 0 3 1.4 4.5 0 3-1.4 4.5 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <div class="leading-tight">
+        <p class="text-white text-sm font-semibold font-display">Gillespie Family Pool Service</p>
+        <p class="text-slate-500 text-xs">Bradenton &amp; Lakewood Ranch, FL &middot; Licensed &amp; Insured</p>
+      </div>
+    </div>
+    <p class="text-slate-500 text-xs">&copy; 2026 Gillespie Family Pool Service. All rights reserved.</p>
+  </div>
+</footer>
+
+<a href="#quote"
+   id="pool-skimmer-mascot"
+   aria-label="Scroll to the quote form — say hi to our skimmer"
+   title="Need a quote? I'm on it."
+   class="hidden sm:flex fixed z-40 items-end justify-center group">
+  <div class="skimmer-flip relative w-full h-full">
+    <div class="skimmer-float relative w-full h-full drop-shadow-xl">
+      <svg viewBox="0 0 100 140" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <line x1="70" y1="30" x2="30" y2="128" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+        <line x1="70" y1="30" x2="30" y2="128" stroke="#334155" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+        <g class="skimmer-hoop" transform="translate(70,30)">
+          <circle cx="0" cy="0" r="26" fill="#e0f2fe" stroke="#0284c7" stroke-width="4"/>
+          <path d="M-18 -14 L14 18 M-14 18 L18 -14 M-22 -2 L2 22 M-2 -22 L22 2 M-22 4 L-4 22 M4 -22 L22 -4"
+                stroke="#0ea5e9" stroke-width="1.4" stroke-linecap="round" opacity="0.55"/>
+          <circle cx="0" cy="0" r="26" fill="none" stroke="#0284c7" stroke-width="4"/>
+          <g class="skimmer-eyes">
+            <circle cx="-8" cy="-3" r="3.2" fill="#0f172a"/>
+            <circle cx="8" cy="-3" r="3.2" fill="#0f172a"/>
+            <circle cx="-7" cy="-4" r="1" fill="#ffffff"/>
+            <circle cx="9" cy="-4" r="1" fill="#ffffff"/>
+          </g>
+          <path d="M-8 7 Q0 14 8 7" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+          <circle cx="-14" cy="4" r="3" fill="#38bdf8" opacity="0.55"/>
+          <circle cx="14" cy="4" r="3" fill="#38bdf8" opacity="0.55"/>
+        </g>
+
+        <circle class="drip" cx="34" cy="118" r="2" fill="#38bdf8"/>
+        <circle class="drip" cx="42" cy="108" r="1.6" fill="#38bdf8"/>
+        <circle class="drip" cx="28" cy="98" r="1.4" fill="#38bdf8"/>
+      </svg>
+    </div>
+  </div>
+  <span class="skimmer-bubble pointer-events-none absolute right-full mr-3 bottom-16 whitespace-nowrap rounded-lg bg-ink text-white text-xs font-medium px-3 py-2 opacity-0 group-hover:opacity-100 shadow-lg">
+    Need a quote? I'm on it! 🌊
+  </span>
+</a>
+
+<script>
+(function () {
+  var mascot = document.getElementById('pool-skimmer-mascot');
+  if (!mascot) return;
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var W = mascot.offsetWidth || 80;
+  var H = mascot.offsetHeight || 112;
+  var MARGIN_TOP = 96;      // keep clear of the fixed header
+  var MARGIN_BOTTOM = 24;
+  var MARGIN_SIDE = 10;
+  var lastX = null;
+
+  function bounds() {
+    return {
+      minX: MARGIN_SIDE,
+      maxX: Math.max(MARGIN_SIDE, window.innerWidth - W - MARGIN_SIDE),
+      minY: MARGIN_TOP,
+      maxY: Math.max(MARGIN_TOP, window.innerHeight - H - MARGIN_BOTTOM)
+    };
+  }
+
+  function placeInitial() {
+    var b = bounds();
+    var x = b.maxX - 4;
+    var y = b.minY + (window.innerHeight - MARGIN_TOP - MARGIN_BOTTOM) * 0.55;
+    mascot.style.left = x + 'px';
+    mascot.style.top = y + 'px';
+    lastX = x;
+  }
+
+  function roam() {
+    var b = bounds();
+    var x = b.minX + Math.random() * (b.maxX - b.minX);
+    var y = b.minY + Math.random() * (b.maxY - b.minY);
+
+    if (lastX !== null) {
+      mascot.classList.toggle('facing-left', x < lastX);
+    }
+    lastX = x;
+
+    mascot.style.left = x + 'px';
+    mascot.style.top = y + 'px';
+
+    var pause = 2600 + Math.random() * 3200;
+    setTimeout(roam, 2600 + pause);
+  }
+
+  placeInitial();
+
+  if (!reduceMotion) {
+    setTimeout(roam, 2200);
+
+    window.addEventListener('resize', function () {
+      var b = bounds();
+      var x = Math.min(Math.max(mascot.offsetLeft, b.minX), b.maxX);
+      var y = Math.min(Math.max(mascot.offsetTop, b.minY), b.maxY);
+      mascot.style.left = x + 'px';
+      mascot.style.top = y + 'px';
+    });
+
+    var proximityTicking = false;
+    document.addEventListener('mousemove', function (e) {
+      if (proximityTicking) return;
+      proximityTicking = true;
+      requestAnimationFrame(function () {
+        var rect = mascot.getBoundingClientRect();
+        var cx = rect.left + rect.width / 2;
+        var cy = rect.top + rect.height / 2;
+        var dist = Math.hypot(e.clientX - cx, e.clientY - cy);
+        mascot.classList.toggle('is-waving', dist < 130);
+        proximityTicking = false;
+      });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
